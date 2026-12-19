@@ -2,11 +2,7 @@
 
 ### End-to-End Data Analytics Project | Excel • Python • Microsoft SQL Server • Power BI
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)"/>  
-\<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>   
-\<img src="[https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)"/>  
-\<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/> 
-\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/> \</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/>   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/> \</p>
 
 ## 📌 Project Overview
 
@@ -20,29 +16,13 @@ The project uses Excel for data analysis, Python for data cleaning and preproces
 
 ## 🛠️ Tools & Technologies
 
-Technology
-
-Purpose
-
-📗 Microsoft Excel
-
-Data inspection and analysis
-
-🐍 Python (Pandas, NumPy)
-
-Data cleaning and transformation
-
-🗄️ Microsoft SQL Server
-
-Data storage and SQL analysis
-
-📊 Power BI
-
-Interactive dashboard and visualization
-
-📓 Jupyter Notebook
-
-Python development and analysis
+| Technology                | Purpose                                 |
+| ------------------------- | --------------------------------------- |
+| 📗 Microsoft Excel        | Data inspection and analysis            |
+| 🐍 Python (Pandas, NumPy) | Data cleaning and transformation        |
+| 🗄️ Microsoft SQL Server  | Data storage and SQL analysis           |
+| 📊 Power BI               | Interactive dashboard and visualization |
+| 📓 Jupyter Notebook       | Python development and analysis         |
 
 ## 🔄 Project Workflow
 
