@@ -11,8 +11,7 @@ An end-to-end data analytics project analyzing **950 Netflix customer records** 
 The project uses Excel for data analysis, Python for data cleaning and preprocessing, Microsoft SQL Server for database management and business analysis, and Power BI for interactive visualization.
 
 ## 📊 Dashboard Preview
-
-
+![Netflix_Dashboard](images/Netflix_Project_Dashboard.png)
 
 ## 🛠️ Tools & Technologies
 
