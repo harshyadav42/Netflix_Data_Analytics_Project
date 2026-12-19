@@ -16,12 +16,29 @@ The project uses Excel for data analysis, Python for data cleaning and preproces
 
 ## 🛠️ Tools & Technologies
 
-- **Microsoft Excel:** Data inspection and preliminary analysis.
-- **Python:** Data cleaning, preprocessing and EDA.
-- **Pandas & NumPy:** Data manipulation and transformation.
-- **Jupyter Notebook:** Python development and analysis.
-- **Microsoft SQL Server:** Database management and SQL analysis.
-- **Power BI:** Interactive dashboard and data visualization.
+Technology
+
+Purpose
+
+📗 Microsoft Excel
+
+Data inspection and analysis
+
+🐍 Python (Pandas, NumPy)
+
+Data cleaning and transformation
+
+🗄️ Microsoft SQL Server
+
+Data storage and SQL analysis
+
+📊 Power BI
+
+Interactive dashboard and visualization
+
+📓 Jupyter Notebook
+
+Python development and analysis
 
 ## 🔄 Project Workflow
 
