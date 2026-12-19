@@ -45,25 +45,42 @@ The project uses Excel for data analysis, Python for data cleaning and preproces
 - Average customer ratings.
 - Customer engagement and subscription performance.
 
-## 💡 Key Insights
+---
 
-- **950** total customers analyzed.
-- **672** active customers.
-- **7M** total revenue.
-- **44.37** average watch hours.
-- **3.76** average customer rating.
-- Premium subscription generated the highest revenue.
-- Active customers represented approximately 70.74% of the customer base.
+## 📈 Key Dashboard Insights
 
-## 📈 Power BI Dashboard Features
+| KPI                 | Result |
+| ------------------- | -----: |
+| Total Customers     |    950 |
+| Active Customers    |    672 |
+| Total Revenue       |     7M |
+| Average Watch Hours |  44.37 |
+| Average Rating      |   3.76 |
 
-- KPI cards for total customers, active customers, revenue, watch hours and ratings.
-- Interactive subscription plan revenue analysis.
-- Customer account status distribution.
-- Geographical customer distribution using map visualization.
-- Customer segmentation by age group.
-- Interactive payment method selection.
-- Watch category slicer for dynamic filtering.
+### Dashboard Features
+
+- 💰 Revenue analysis by subscription plan.
+- 👥 Customer distribution by account status.
+- 🌍 Geographical customer distribution.
+- 🎯 Customer segmentation by age group.
+- 💳 Payment method analysis.
+- 📺 Interactive watch-category filters.
+
+---
+
+## 🧹 Python Data Cleaning & Feature Engineering
+
+- Removed duplicate records.
+- Handled missing and inconsistent values.
+- Removed unnecessary whitespace.
+- Standardized country, genre, subscription plan, and account status.
+- Converted numerical and date columns into appropriate data types.
+- Created additional analytical columns:
+  - `Customer_Revenue`
+  - `Engagement_Score`
+  - `Age_Group`
+  - `Watch_Category`
+  - `Active_Flag`
 
 ## 🚀 Business Recommendations
 
